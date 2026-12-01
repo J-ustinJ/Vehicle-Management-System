@@ -9,6 +9,8 @@ from .auth import auth
 from .booking import booking
 from .service import service
 from .invoices import invoices
+from .inspections import inspections
+from .reports import reports
 
 
 def create_app():
@@ -20,6 +22,8 @@ def create_app():
     application.register_blueprint(booking)
     application.register_blueprint(service)
     application.register_blueprint(invoices)
+    application.register_blueprint(inspections)
+    application.register_blueprint(reports)
 
     @application.route('/')
     def home():
@@ -61,3 +65,4 @@ def create_app():
     return application
 
 app = create_app()
+
